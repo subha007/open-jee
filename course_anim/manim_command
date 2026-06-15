@@ -1,0 +1,1 @@
+manim -pqk lineq_2_normal_form.py NormalFormOfLine -s 

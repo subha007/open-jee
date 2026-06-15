@@ -1,0 +1,20 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore Manim generated files
+media/
+*.mp4
+*.png
+*.gif
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore Jupyter notebook checkpoints (if using %%manim in notebooks)
+.ipynb_checkpoints/
+
+# Ignore VSCode and other editor settings
+.vscode/
+*.swp
